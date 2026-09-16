@@ -1,5 +1,7 @@
 # SCENIC+ Gene Regulatory Network Inference — BPTF KO vs WT Mammary Epithelial Cells
 
+> AI tools were used in developing this repository — see [AI_DISCLOSURE.md](AI_DISCLOSURE.md) for details.
+
 This repository contains the complete analysis pipeline for inferring and characterising gene regulatory networks (eRegulons) from paired single-cell RNA-seq and scATAC-seq data using [SCENIC+](https://scenicplus.readthedocs.io/).
 
 ## Biological context
