@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# AI usage note: written with Claude (Anthropic), reviewed and validated by the author — see AI_DISCLOSURE.md for the full disclosure.
 """
 01_pycisTopic.py — cisTopic LDA topic modeling on ATAC peak matrix
 Mouse mammary epithelial cells (WT2_ATAC + KO3_ATAC): BMyo, BL, LHS, LASPs

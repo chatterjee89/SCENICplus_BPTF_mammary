@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# AI usage note: written with Claude (Anthropic), reviewed and validated by the author — see AI_DISCLOSURE.md for the full disclosure.
 """
 04_plots.py — Comprehensive SCENIC+ visualization
 Generates all figures: cisTopic UMAPs/heatmaps, pycisTarget motif dotplots,

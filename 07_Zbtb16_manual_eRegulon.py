@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# AI usage note: written with Claude (Anthropic), reviewed and validated by the author — see AI_DISCLOSURE.md for the full disclosure.
 """
 07_Zbtb16_manual_eRegulon.py — Manual Zbtb16 eRegulon analysis.
 

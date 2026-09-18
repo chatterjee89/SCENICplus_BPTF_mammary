@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# AI usage note: written with Claude (Anthropic), reviewed and validated by the author — see AI_DISCLOSURE.md for the full disclosure.
 """
 05_KO_vs_WT_eRegulon.py — Differential eRegulon activity: KO vs WT per cell type.
 

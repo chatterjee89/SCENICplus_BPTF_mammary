@@ -8,6 +8,11 @@ Usage:
   conda run -n scenicplus python run_pipeline.py
   conda run -n scenicplus python run_pipeline.py --resume-from 4
   conda run -n scenicplus python run_pipeline.py --dry-run
+
+AI usage note: this orchestrator and the numbered pipeline steps it calls
+(00-08 below) were written by Claude (Anthropic) and reviewed/validated by
+the author at each step. See AI_DISCLOSURE.md for the full repo-wide
+disclosure.
 """
 import os, sys, subprocess, time, threading, argparse, shutil, glob
 from datetime import datetime, timedelta

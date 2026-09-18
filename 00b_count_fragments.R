@@ -1,4 +1,5 @@
 #!/usr/bin/env Rscript
+# AI usage note: written with Claude (Anthropic), reviewed and validated by the author — see AI_DISCLOSURE.md for the full disclosure.
 # 00b_count_fragments.R
 # Count ATAC fragments against the new consensus peaks using Signac FeatureMatrix.
 # 333HL = KO3 (1123 cells, suffix _1), 811NH = WT2 (1558 cells, suffix _2)

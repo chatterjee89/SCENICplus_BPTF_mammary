@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# AI usage note: written with Claude (Anthropic), reviewed and validated by the author — see AI_DISCLOSURE.md for the full disclosure.
 """
 03_SCENIC_plus.py — SCENIC+ eGRN inference (pseudomultiome mode)
 RNA (WT2/KO3) and ATAC (WT2_ATAC/KO3_ATAC) are separate samples linked by cell type.

@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# AI usage note: written with Claude (Anthropic), reviewed and validated by the author — see AI_DISCLOSURE.md for the full disclosure.
 """
 02_pycisTarget.py — Motif enrichment using pycistarget
 Runs cisTarget on binarized topic region sets using the regions_vs_motifs database.

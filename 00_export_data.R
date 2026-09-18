@@ -1,3 +1,4 @@
+# AI usage note: written with Claude (Anthropic), reviewed and validated by the author — see AI_DISCLOSURE.md for the full disclosure.
 library(Seurat)
 library(Signac)
 library(Matrix)

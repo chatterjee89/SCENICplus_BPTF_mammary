@@ -1,4 +1,5 @@
 #!/usr/bin/env python
+# AI usage note: written with Claude (Anthropic), reviewed and validated by the author — see AI_DISCLOSURE.md for the full disclosure.
 """
 00_build_consensus.py
 Build a consensus peak set from 8 pseudobulk MACS2 narrowPeak files
